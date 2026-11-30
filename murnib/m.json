@@ -1,0 +1,23 @@
+{
+ "name": "Murnib",
+ "symbol": "MURNIB",
+ "description": "Still Here. Still Waiting.",
+ "image": "https://raw.githubusercontent.com/edward0207/tokenmeta/main/murnib/logo.jpg",
+ "showName": true,
+ "createdOn": "https://pons.fun",
+ "website": "https://forecastle.vercel.app",
+ "twitter": "https://x.com/MurnibPad",
+ "extensions": {
+  "website": "https://forecastle.vercel.app",
+  "twitter": "https://x.com/MurnibPad"
+ },
+ "properties": {
+  "files": [
+   {
+    "uri": "https://raw.githubusercontent.com/edward0207/tokenmeta/main/murnib/logo.jpg",
+    "type": "image/jpeg"
+   }
+  ],
+  "category": "image"
+ }
+}
